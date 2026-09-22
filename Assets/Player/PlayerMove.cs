@@ -2,16 +2,13 @@ using UnityEngine;
 
 public class PlayerMove : MonoBehaviour
 {
+    //プレイヤーの速度を指定する
    public float _playerSpeed = 0.01f;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
+ 
     // Update is called once per frame
     void Update()
     {
+        //WASDで指定された座標内を移動する
         if (Input.GetKey(KeyCode.W) && transform.position.y < 4.5f)
         {
             transform.Translate(0, _playerSpeed, 0);
