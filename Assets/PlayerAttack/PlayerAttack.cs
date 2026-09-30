@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+// 自機に付け、通常弾の生成と発射間隔を管理する。
 public class PlayerAttack : MonoBehaviour
 {
     [SerializeField] private PlayerBullet bulletPrefab;
@@ -9,6 +10,7 @@ public class PlayerAttack : MonoBehaviour
 
     private float nextFireTime;
 
+    // Zキー長押し中に連射する。発射間隔はゲーム時間基準で、スローの影響を受ける。
     private void Update()
     {
         // このプロジェクトは新しいInput Systemを使用している。

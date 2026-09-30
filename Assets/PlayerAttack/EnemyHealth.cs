@@ -1,17 +1,19 @@
 using UnityEngine;
 
-// 敵側の最小限の受け口。敵オブジェクトに付けて使用する。
+// 敵に付けるダメージ受付用コンポーネント。体力を管理し、0になったら敵を消滅させる。
 public class EnemyHealth : MonoBehaviour
 {
     [SerializeField, Min(1)] private int maxHealth = 3;
 
     public int CurrentHealth { get; private set; }
 
+    // 現在体力を設定された最大体力で初期化する。
     private void Awake()
     {
         CurrentHealth = maxHealth;
     }
 
+    // 正のダメージを受け付ける。体力0の相手への追加ダメージは無視する。
     public void TakeDamage(int damage)
     {
         if (damage <= 0 || CurrentHealth <= 0)
