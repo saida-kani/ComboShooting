@@ -20,4 +20,16 @@ public class GameTitleManager : MonoBehaviour
     {
         SceneManager.LoadScene("RankingScene");
     }
+
+    //リザルトのシーンを呼び出す関数
+    public void ShowResult()
+    {
+        SceneManager.LoadScene("ResultScene");
+    }
+
+    //EnemyDamage(仮のバトルシーン)を呼び出す関数
+    public void StartTest()
+    {
+        SceneManager.LoadScene("EnemyDamage");
+    }    
 }
