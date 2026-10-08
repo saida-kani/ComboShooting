@@ -36,6 +36,10 @@ public class ScoreManager : MonoBehaviour
     /// </summary>
     private List<ScoreData> scoreList = new List<ScoreData>();
 
+    // 最後にプレイしたプレイヤー名とスコア
+    private string lastPlayerName = "";
+    private int lastPlayerScore = 0;
+
     /// <summary>
     /// JsonUtilityでListを保存するためのクラス
     /// </summary>
@@ -49,6 +53,8 @@ public class ScoreManager : MonoBehaviour
     /// PlayerPrefsに保存するときに使用するキー
     /// </summary>
     private const string SCORE_SAVE_KEY = "ScoreRanking";
+    private const string LAST_PLAYER_NAME_KEY = "LastPlayerName";
+    private const string LAST_PLAYER_SCORE_KEY = "LastPlayerScore";
 
     private void Awake()
     {
@@ -60,12 +66,16 @@ public class ScoreManager : MonoBehaviour
         }
 
         Instance = this;
-
         // シーン遷移してもScoreManagerを維持する
         DontDestroyOnLoad(gameObject);
 
         // 保存されているランキングを読み込む
         LoadScoreList();
+
+
+
+
+        AddTestScoreData(); ///////////////////////////////////////////////////////////////
     }
 
     /// <summary>
@@ -103,6 +113,14 @@ public class ScoreManager : MonoBehaviour
         // Playerクラスからプレイヤー名を取得
         string playerName = player.getName();
 
+        // 初期化する前に今回のスコアを保存しておく
+        int finalScore = currentScore;
+
+        // 最後に遊んだプレイヤーの情報を更新
+        lastPlayerName = playerName;
+        lastPlayerScore = finalScore;
+        SaveLastPlayerData();
+
         // 同じ名前のプレイヤーを検索
         ScoreData existingData =
             scoreList.Find(data => data.playerName == playerName);
@@ -110,15 +128,15 @@ public class ScoreManager : MonoBehaviour
         if (existingData != null)
         {
             // 現在スコアの方が高い場合のみ更新
-            if (currentScore > existingData.score)
+            if (finalScore > existingData.score)
             {
-                existingData.score = currentScore;
+                existingData.score = finalScore;
             }
         }
         else
         {
             // 登録されていないプレイヤーの場合は新しく追加
-            scoreList.Add(new ScoreData(playerName, currentScore));
+            scoreList.Add(new ScoreData(playerName, finalScore));
         }
 
         // スコアが高い順に並び替える
@@ -136,6 +154,37 @@ public class ScoreManager : MonoBehaviour
     public List<ScoreData> GetScoreList()
     {
         return scoreList;
+    }
+    /// <summary>
+    /// 最後にプレイしたプレイヤー名を取得する
+    /// </summary>
+    public string GetLastPlayerName()
+    {
+        return lastPlayerName;
+    }
+
+    /// <summary>
+    /// 最後にプレイしたときのスコアを取得する
+    /// </summary>
+    public int GetLastPlayerScore()
+    {
+        return lastPlayerScore;
+    }
+
+    /// <summary>
+    /// 最後にプレイしたプレイヤーのランキング順位を取得する
+    /// </summary>
+    public int GetLastPlayerRank()
+    {
+        for (int i = 0; i < scoreList.Count; i++)
+        {
+            if (scoreList[i].playerName == lastPlayerName)
+            {
+                return i + 1;
+            }
+        }
+
+        return -1;
     }
 
     /// ランキングデータをPlayerPrefsに保存する
@@ -175,5 +224,69 @@ public class ScoreManager : MonoBehaviour
         {
             scoreList = new List<ScoreData>();
         }
+    }
+    /// <summary>
+    /// 最後にプレイしたプレイヤー情報を保存する
+    /// </summary>
+    private void SaveLastPlayerData()
+    {
+        PlayerPrefs.SetString(
+            LAST_PLAYER_NAME_KEY,
+            lastPlayerName
+        );
+
+        PlayerPrefs.SetInt(
+            LAST_PLAYER_SCORE_KEY,
+            lastPlayerScore
+        );
+
+        PlayerPrefs.Save();
+    }
+
+    /// <summary>
+    /// 最後にプレイしたプレイヤー情報を読み込む
+    /// </summary>
+    private void LoadLastPlayerData()
+    {
+        lastPlayerName =
+            PlayerPrefs.GetString(
+                LAST_PLAYER_NAME_KEY,
+                ""
+            );
+
+        lastPlayerScore =
+            PlayerPrefs.GetInt(
+                LAST_PLAYER_SCORE_KEY,
+                0
+            );
+    }
+
+
+    /// <summary>
+    /// ランキング表示確認用のテストデータを追加する
+    /// </summary>
+    public void AddTestScoreData()
+    {
+        scoreList.Clear();
+
+        scoreList.Add(new ScoreData("Alice", 15000));
+        scoreList.Add(new ScoreData("Bob", 12500));
+        scoreList.Add(new ScoreData("Charlie", 10000));
+        scoreList.Add(new ScoreData("David", 8500));
+        scoreList.Add(new ScoreData("Emma", 7000));
+        scoreList.Add(new ScoreData("Frank", 5500));
+        scoreList.Add(new ScoreData("Grace", 4000));
+        scoreList.Add(new ScoreData("Henry", 3000));
+        scoreList.Add(new ScoreData("Ivy", 2000));
+        scoreList.Add(new ScoreData("Jack", 1000));
+
+        // スコアの降順に並び替える
+        scoreList.Sort(
+            (a, b) => b.score.CompareTo(a.score)
+        );
+
+        // 最後にプレイしたプレイヤーもテスト用に設定
+        lastPlayerName = "David";
+        lastPlayerScore = 8500;
     }
 }
