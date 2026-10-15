@@ -8,7 +8,7 @@ public class EnemyHealth : MonoBehaviour
     public int CurrentHealth { get; private set; }
 
     // 現在体力を設定された最大体力で初期化する。
-    private void Awake()
+    protected virtual void Awake()
     {
         CurrentHealth = maxHealth;
     }
@@ -21,6 +21,12 @@ public class EnemyHealth : MonoBehaviour
 
         CurrentHealth = Mathf.Max(0, CurrentHealth - damage);
         if (CurrentHealth == 0)
-            Destroy(gameObject);
+            Die();
+    }
+
+    // 継承先で撃破時の処理を追加できるようにする。
+    protected virtual void Die()
+    {
+        Destroy(gameObject);
     }
 }
