@@ -20,4 +20,10 @@ public class GameTitleManager : MonoBehaviour
     {
         SceneManager.LoadScene("RankingScene");
     }
+
+    //名前入力のシーンを呼び出す関数
+    public void InputName()
+    {
+        SceneManager.LoadScene("PlayerName");
+    }
 }
