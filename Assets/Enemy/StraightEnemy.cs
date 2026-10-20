@@ -3,8 +3,7 @@ using UnityEngine;
 // 動作確認用の直進する敵。移動・発射の設定はInspectorから変更できる。
 public class StraightEnemy : Enemy
 {
-    // 移動方向と1秒あたりの速さ。方向が(1, 0)なら右、(0, -1)なら下へ進む。
-    [SerializeField] private Vector2 moveDirection = Vector2.right;
+    // 1秒あたりの速さ。移動方向は基底クラスで保持し、生成側からも設定できる。
     [SerializeField, Min(0f)] private float moveSpeed = 1f;
     [SerializeField] private Vector2 fireDirection = Vector2.down;
     [SerializeField, Min(0.01f)] private float fireInterval = 1f;
@@ -18,7 +17,7 @@ public class StraightEnemy : Enemy
     // 現在位置に「方向×速度×経過時間」を足して次の位置を返す。スローの影響も受ける。
     protected override Vector2 GetNextPosition(Vector2 currentPosition)
     {
-        return currentPosition + moveDirection.normalized * moveSpeed * Time.deltaTime;
+        return currentPosition + MoveDirection.normalized * moveSpeed * Time.deltaTime;
     }
 
     // 共通の移動処理を実行し、設定したゲーム内時間の間隔で弾を発射する。
