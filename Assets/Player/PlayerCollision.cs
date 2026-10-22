@@ -2,13 +2,15 @@ using UnityEngine;
 
 public class PlayerCollision : MonoBehaviour
 {
-
-    //プレイヤーの初期体力
+    // プレイヤーの初期体力
     public int currentHp = 100;
-    
+
     public GameObject gameOverPanel;
 
-    //プレイヤーと"Enemy"タグがついたオブジェクトが接触したときに関数 TakeDamage を呼び出す
+    // かすり判定のスクリプト
+    [SerializeField] private GrazeDetector grazeDetector;
+
+    // プレイヤーと"Enemy"タグがついたオブジェクトが接触したとき
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Enemy"))
@@ -17,6 +19,9 @@ public class PlayerCollision : MonoBehaviour
 
             if (enemyDamage != null)
             {
+                // 被弾したことをかすり判定に伝える
+                grazeDetector.OnHit(other.gameObject);
+
                 TakeDamage(enemyDamage.attackPower);
             }
         }
@@ -24,13 +29,13 @@ public class PlayerCollision : MonoBehaviour
 
     public void TakeDamage(int attackPower)
     {
-        //（現在体力）ー（敵の攻撃力）
+        // （現在体力）ー（敵の攻撃力）
         currentHp -= attackPower;
 
-        //現在体力の表示（デバッグ用）
+        // 現在体力の表示（デバッグ用）
         Debug.Log("ダメージを受けました！ 現在の体力：" + currentHp);
 
-        //現在体力が０を下回った際に関数 Die を呼び出す
+        // 現在体力が０を下回った際に関数 Die を呼び出す
         if (currentHp <= 0)
         {
             Die();
@@ -39,8 +44,7 @@ public class PlayerCollision : MonoBehaviour
 
     private void Die()
     {
-
-        //ゲームオーバー時のUIを表示        
+        // ゲームオーバー時のUIを表示
         gameOverPanel.SetActive(true);
     }
 }
