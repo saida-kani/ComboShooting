@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class PlayerCollision : MonoBehaviour
 {
+    [SerializeField]
+    private Player player;
 
     //プレイヤーの初期体力
     public int currentHp = 100;
@@ -39,7 +41,7 @@ public class PlayerCollision : MonoBehaviour
 
     private void Die()
     {
-
+        ScoreManager.Instance.SaveCurrentScore(player);
         //ゲームオーバー時のUIを表示        
         gameOverPanel.SetActive(true);
     }
