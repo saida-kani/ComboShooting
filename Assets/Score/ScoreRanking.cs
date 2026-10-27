@@ -41,9 +41,6 @@ public class ScoreRanking : MonoBehaviour
         string lastPlayerName =
             ScoreManager.Instance.GetLastPlayerName();
 
-        Debug.Log(scoreList);
-        Debug.Log(lastPlayerName);
-        Debug.Log(scoreList.Count);
         for (int i = 0; i < scoreList.Count; i++)
         {
             ScoreManager.ScoreData data = scoreList[i];
@@ -54,7 +51,6 @@ public class ScoreRanking : MonoBehaviour
                     rankingContent
                 );
 
-            Debug.Log(i);
             int rank = i + 1;
 
             bool isCurrentPlayer =

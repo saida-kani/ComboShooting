@@ -17,12 +17,20 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/GameScene/BattleScene.unity
     guid: 0b97c765d9de0a04abf417286d31d429
-  - enabled: 1
+  - enabled: 0
     path: Assets/GameScene/ResultScene.unity
     guid: 8065b68aaa0d8f7458e2404b7547d040
   - enabled: 1
     path: Assets/PlayerName/PlayerName.unity
     guid: c506d24caacab8f4884aff1d30565ffe
+    path: Assets/Scenes/EnemyDamage.unity
+    guid: 8ab4a8d27ea3a5e4fb3cd3feebba4cc6
+  - enabled: 1
+    path: Assets/ProvDev/Scenes/PlayGame.unity
+    guid: f46c2cc981f4c2740825c672914761a1
+  - enabled: 1
+    path: Assets/ProvDev/Scenes/ResultScene.unity
+    guid: a236b451379daa945a0b5b23167ccb73
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
