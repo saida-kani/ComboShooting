@@ -8,6 +8,10 @@ public abstract class Enemy : EnemyHealth
     [SerializeField] private EnemyBullet bulletPrefab;
     [SerializeField] private UnityEvent onDefeated = new UnityEvent();
 
+    // 生成時に設定する移動方向。Inspectorで指定した方向も同じ値を使う。
+    [SerializeField] private Vector2 moveDirection = Vector2.right;
+    protected Vector2 MoveDirection => moveDirection;
+
     private Camera gameCamera;
     private bool hasEnteredScreen;
 
@@ -34,6 +38,13 @@ public abstract class Enemy : EnemyHealth
 
         Vector2 nextPosition = GetNextPosition(transform.position);
         transform.position = new Vector3(nextPosition.x, nextPosition.y, transform.position.z);
+    }
+
+    // 生成側から初期の移動方向を指定する。速さは各敵の設定を使う。
+    public void SetMoveDirection(Vector2 direction)
+    {
+        if (direction.sqrMagnitude > 0f)
+            moveDirection = direction.normalized;
     }
 
     // 現在位置を受け取り、次のフレームの位置を返す。移動量ではない。
