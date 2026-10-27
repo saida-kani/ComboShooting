@@ -44,7 +44,8 @@ public class PlayerCollision : MonoBehaviour
 
     private void Die()
     {
-        // ゲームオーバー時のUIを表示
+        ScoreManager.Instance.SaveCurrentScore(player);
+        //ゲームオーバー時のUIを表示        
         gameOverPanel.SetActive(true);
     }
 }
