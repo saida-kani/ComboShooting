@@ -23,6 +23,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/EnemyDamage.unity
     guid: 8ab4a8d27ea3a5e4fb3cd3feebba4cc6
+  - enabled: 1
+    path: Assets/Scenes/WaveManagerTest.unity
+    guid: bd65cb58d172c4e41b340d02feaa8179
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
