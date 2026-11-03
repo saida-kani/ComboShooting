@@ -71,11 +71,6 @@ public class ScoreManager : MonoBehaviour
 
         // 保存されているランキングを読み込む
         LoadScoreList();
-
-
-
-
-        AddTestScoreData(); ///////////////////////////////////////////////////////////////
     }
 
     /// <summary>
@@ -286,7 +281,7 @@ public class ScoreManager : MonoBehaviour
         );
 
         // 最後にプレイしたプレイヤーもテスト用に設定
-        lastPlayerName = "David";
-        lastPlayerScore = 8500;
+        //lastPlayerName = "David";
+        //lastPlayerScore = 8500;
     }
 }
