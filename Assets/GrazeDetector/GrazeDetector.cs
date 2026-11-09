@@ -71,6 +71,7 @@ public class GrazeDetector : MonoBehaviour
 
         grazeText.text = "Graze: " + grazeCount;
 
+        ScoreUI.Instance.AddScore(30);　// かすり成功時にスコアを加算
         Debug.Log("かすり成立！ 回数：" + grazeCount);
     }
 

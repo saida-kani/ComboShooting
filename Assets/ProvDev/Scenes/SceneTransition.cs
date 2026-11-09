@@ -6,7 +6,7 @@ public class SceneTransition : MonoBehaviour
     //バトルステージのシーンを呼び出す関数
     public void StartGame()
     {
-        SceneManager.LoadScene("PlayGame");
+        SceneManager.LoadScene("PlayerName");
     }
 
     //タイトルのシーンを呼び出す関数

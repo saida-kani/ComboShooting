@@ -7,6 +7,28 @@ using UnityEngine;
 /// </summary>
 public class ScoreUI : MonoBehaviour
 {
+    // シングルトン化し、他クラスからも参照できるように
+    public static ScoreUI Instance { get; private set; }
+
+    private void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this)
+        {
+            Instance = null;
+        }
+    }
+
     [Header("UI")]
     [SerializeField]
     private TMP_Text scoreText;
