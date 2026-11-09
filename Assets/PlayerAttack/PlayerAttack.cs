@@ -6,25 +6,35 @@ public class PlayerAttack : MonoBehaviour
 {
     [SerializeField] private PlayerBullet bulletPrefab;
     [SerializeField, Min(0.01f)] private float fireInterval = 0.2f;
-    [SerializeField] private Vector2 fireDirection = Vector2.up;
 
     private float nextFireTime;
 
-    // Zキー長押し中に連射する。発射間隔はゲーム時間基準で、スローの影響を受ける。
+    // 左クリックでカーソル方向へ撃つ。発射間隔はゲーム時間基準で、スローの影響を受ける。
     private void Update()
     {
-        // このプロジェクトは新しいInput Systemを使用している。
-        if (Keyboard.current == null || !Keyboard.current.zKey.isPressed)
+        Mouse mouse = Mouse.current;
+        if (mouse == null || !mouse.leftButton.wasPressedThisFrame)
             return;
 
         if (Time.timeScale == 0f || Time.time < nextFireTime || bulletPrefab == null)
             return;
 
-        if (fireDirection.sqrMagnitude == 0f)
+        Camera gameCamera = Camera.main;
+        if (gameCamera == null)
             return;
 
-        // 移動スクリプトを参照せず、自機の現在位置から発射する。
-        PlayerBullet bullet = Instantiate(bulletPrefab, transform.position, Quaternion.identity);
+        Vector3 firePosition = transform.position;
+        // カメラからカーソルへ伸びるレイを、自機と同じXY平面に投影する。
+        Ray cursorRay = gameCamera.ScreenPointToRay(mouse.position.ReadValue());
+        Plane firePlane = new Plane(Vector3.forward, firePosition);
+        if (!firePlane.Raycast(cursorRay, out float distance))
+            return;
+
+        Vector2 fireDirection = cursorRay.GetPoint(distance) - firePosition;
+        if (fireDirection.sqrMagnitude <= 0.000001f)
+            return;
+
+        PlayerBullet bullet = Instantiate(bulletPrefab, firePosition, Quaternion.identity);
         bullet.Launch(fireDirection);
         nextFireTime = Time.time + Mathf.Max(0.01f, fireInterval);
     }

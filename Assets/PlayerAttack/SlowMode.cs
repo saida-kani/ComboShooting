@@ -10,6 +10,7 @@ public class SlowMode : MonoBehaviour
     [SerializeField, Min(0f)] private float initialEnergy = 5f;
     [SerializeField, Min(0.01f)] private float energyPerSecond = 1f;
     [SerializeField, Min(0f)] private float recoveryPerSecond = 0.5f;
+    [SerializeField] private Canvas slowTint;
 
     public float CurrentEnergy { get; private set; }
     public float MaxEnergy => maxEnergy;
@@ -23,6 +24,8 @@ public class SlowMode : MonoBehaviour
     private void Awake()
     {
         CurrentEnergy = Mathf.Clamp(initialEnergy, 0f, maxEnergy);
+        if (slowTint != null)
+            slowTint.enabled = false;
     }
 
     // Shift入力と残量から開始・継続・解除を判断し、消費または回復を進める。
@@ -60,6 +63,8 @@ public class SlowMode : MonoBehaviour
             previousTimeScale = Time.timeScale;
             previousFixedDeltaTime = Time.fixedDeltaTime;
             IsSlowing = true;
+            if (slowTint != null)
+                slowTint.enabled = true;
         }
 
         appliedTimeScale = previousTimeScale * slowTimeScale;
@@ -91,6 +96,8 @@ public class SlowMode : MonoBehaviour
             Time.timeScale = previousTimeScale;
         Time.fixedDeltaTime = previousFixedDeltaTime;
         IsSlowing = false;
+        if (slowTint != null)
+            slowTint.enabled = false;
     }
 
     // 無効化・破棄時に、ゲーム全体の時間設定がスローのまま残ることを防ぐ。
