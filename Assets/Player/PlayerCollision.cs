@@ -44,7 +44,8 @@ public class PlayerCollision : MonoBehaviour
 
     private void Die()
     {
-        ScoreManager.Instance.SaveCurrentScore(player);
+        // TODO: Playerの参照を設定してからスコア保存を再開する。
+        // ScoreManager.Instance.SaveCurrentScore(player);
         //ゲームオーバー時のUIを表示        
         gameOverPanel.SetActive(true);
     }
