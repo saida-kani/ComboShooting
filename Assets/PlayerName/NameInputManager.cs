@@ -87,6 +87,6 @@ public class NameInputManager : MonoBehaviour
 
     private void LoadMainScene()
     {
-        SceneManager.LoadScene("BattleScene");
+        SceneManager.LoadScene("PlayGame");
     }
 }

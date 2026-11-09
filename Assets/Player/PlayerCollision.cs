@@ -10,6 +10,12 @@ public class PlayerCollision : MonoBehaviour
     // かすり判定のスクリプト
     [SerializeField] private GrazeDetector grazeDetector;
 
+    [SerializeField] private Player player;
+
+    // ゲームの進行時間を管理するオブジェクト。ゲーム終了時の生存時間の表示に使用する
+    [SerializeField] private GameController gameController;
+
+
     // プレイヤーと"Enemy"タグがついたオブジェクトが接触したとき
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -44,7 +50,12 @@ public class PlayerCollision : MonoBehaviour
 
     private void Die()
     {
+        // タイマー停止と生存時間の表示
+        gameController.GameOver();
+
+        // スコア保存
         ScoreManager.Instance.SaveCurrentScore(player);
+
         //ゲームオーバー時のUIを表示        
         gameOverPanel.SetActive(true);
     }
