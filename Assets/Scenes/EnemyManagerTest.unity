@@ -303,8 +303,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1295718340
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
@@ -349,6 +349,7 @@ MonoBehaviour:
   initialEnergy: 5
   energyPerSecond: 1
   recoveryPerSecond: 0.5
+  slowTint: {fileID: 841140388}
 --- !u!114 &600607885
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1030,6 +1031,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2059779652}
   m_CullTransparentMesh: 1
+--- !u!1001 &841140387
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8146603587513186536, guid: 3c4070efd87931843b046b49f79a04d2, type: 3}
+      propertyPath: m_Camera
+      value:
+      objectReference: {fileID: 1515057512}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3c4070efd87931843b046b49f79a04d2, type: 3}
+--- !u!223 &841140388 stripped
+Canvas:
+  m_CorrespondingSourceObject: {fileID: 8146603587513186536, guid: 3c4070efd87931843b046b49f79a04d2, type: 3}
+  m_PrefabInstance: {fileID: 841140387}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1039,3 +1062,4 @@ SceneRoots:
   - {fileID: 2100000701}
   - {fileID: 1155705130}
   - {fileID: 1780161572}
+  - {fileID: 841140387}
