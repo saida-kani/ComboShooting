@@ -19,6 +19,15 @@ public class RankingItem : MonoBehaviour
     [SerializeField]
     private Image backgroundImage;
 
+    [SerializeField]
+    private GameObject GoldMedal;
+
+    [SerializeField]
+    private GameObject SilverMedal;
+
+    [SerializeField]
+    private GameObject BronzeMedal;
+
     [Header("í èÌéûÇÃîwåiêF")]
     [SerializeField]
     private Color normalColor = Color.white;
@@ -68,17 +77,20 @@ public class RankingItem : MonoBehaviour
         {
             case 1:
                 rankText.color = firstPlaceColor;
-                rankText.text = "ÅöRANK 1";
+                rankText.text = " RANK 1";
+                GoldMedal.SetActive(true);
                 break;
 
             case 2:
                 rankText.color = secondPlaceColor;
-                rankText.text = "ÅöRANK 2";
+                rankText.text = " RANK 2";
+                SilverMedal.SetActive(true);
                 break;
 
             case 3:
                 rankText.color = thirdPlaceColor;
-                rankText.text = "ÅöRANK 3";
+                rankText.text = " RANK 3";
+                BronzeMedal.SetActive(true);
                 break;
 
             default:
