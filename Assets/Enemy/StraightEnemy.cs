@@ -6,11 +6,11 @@ public class StraightEnemy : Enemy
     // 1秒あたりの速さ。移動方向は基底クラスで保持し、生成側からも設定できる。
     [SerializeField, Min(0f)] private float moveSpeed = 1f;
     [SerializeField] private Vector2 fireDirection = Vector2.down;
-    [SerializeField, Min(0.01f)] private float fireInterval = 1f;
+    [SerializeField, Min(0.01f)] private float fireInterval = 3f;
     [SerializeField] private Vector2 bulletSize = new Vector2(0.25f, 0.25f);
     [SerializeField] private Sprite bulletAppearance;
     [SerializeField, Min(1)] private int bulletDamage = 1;
-    [SerializeField, Min(0.01f)] private float bulletSpeed = 3f;
+    [SerializeField, Min(0.01f)] private float bulletSpeed = 1f;
 
     private float fireTimer;
 
