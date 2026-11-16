@@ -85,7 +85,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 45ad8e2ea87c71c49b99bac3f3cf322d, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 56bdccf73798237439893be2c336eee2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -129,17 +129,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.007517278, y: -0.0015034378}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.97, y: 0.84}
+    oldSize: {x: 0.93, y: 0.84}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.8707025, y: 0.7624535}
   m_EdgeRadius: 0
 --- !u!114 &1730729335
 MonoBehaviour:
@@ -153,11 +153,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b85253dfa3ccfa24195fa993ffae935d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StraightEnemy
-  maxHealth: 3
+  maxHealth: 5
   bulletPrefab: {fileID: 47786911503474904, guid: 244e317275a545cd81311d1bcdb49ca8, type: 3}
   onDefeated:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UnityEditor.MonoScript, UnityEditor.CoreModule
+        m_MethodName: 
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   moveDirection: {x: 1, y: 0}
   moveSpeed: 1
   fireDirection: {x: 0, y: -1}

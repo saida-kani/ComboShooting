@@ -4,7 +4,7 @@ using UnityEngine.UI;
 public class PlayerHPBar : MonoBehaviour
 {
     // HPを管理するスクリプト
-    [SerializeField] private HPTestCollision HPTestCollision;
+    [SerializeField] private PlayerCollision playerCollision;
 
     // HPバー本体
     [SerializeField] private Image hpBarFill;
@@ -15,7 +15,7 @@ public class PlayerHPBar : MonoBehaviour
     private void Update()
     {
         // 現在のHPを取得
-        int currentHp = HPTestCollision.currentHp;
+        int currentHp = playerCollision.currentHp;
 
         // HPの割合を計算
         float hpRate = (float)currentHp / maxHp;

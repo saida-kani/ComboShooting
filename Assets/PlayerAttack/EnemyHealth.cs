@@ -29,4 +29,9 @@ public class EnemyHealth : MonoBehaviour
     {
         Destroy(gameObject);
     }
+
+    public int GetMaxHealth()
+    {
+        return this.maxHealth;
+    }
 }

@@ -36,7 +36,7 @@ public class EnemyManager : MonoBehaviour
     [SerializeField] private TargetMode targetMode = TargetMode.Center;
     [SerializeField] private Transform player;
     // 狙う位置のばらつき。画面の幅・高さに対する割合で、0ならばらつきなし。
-    [SerializeField] private Vector2 targetSpread = new Vector2(0.15f, 0.1f);
+    [SerializeField] private Vector2 targetSpread = new Vector2(0.3f, 0.2f);
 
     // 設定が有効なら、再生開始時に1体だけ生成する。
     private void Start()

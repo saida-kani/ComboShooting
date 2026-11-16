@@ -33,8 +33,23 @@ public class PlayerBullet : MonoBehaviour
     // 指定方向へ速度を設定する。以降の移動はRigidbody2Dに任せる。
     public void Launch(Vector2 direction)
     {
-        // 向きだけを使うことで、斜めに撃っても同じ速さになる。
-        body.linearVelocity = direction.normalized * speed;
+        if (direction.sqrMagnitude == 0f)
+            return;
+
+        // 発射方向を正規化
+        Vector2 normalizedDirection = direction.normalized;
+
+        // 発射方向に速度を設定
+        body.linearVelocity = normalizedDirection * speed;
+
+        // 発射方向から角度を計算
+        float angle = Mathf.Atan2(
+            normalizedDirection.y,
+            normalizedDirection.x
+        ) * Mathf.Rad2Deg;
+
+        // 弾の向きを進行方向に合わせる
+        transform.rotation = Quaternion.Euler(0f, 0f, angle + 90f);
     }
 
     // 弾の中心がカメラの表示範囲外、またはカメラの背後に出たら消滅させる。

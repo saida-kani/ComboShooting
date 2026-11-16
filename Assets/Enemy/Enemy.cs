@@ -36,8 +36,28 @@ public abstract class Enemy : EnemyHealth
         if (CurrentHealth <= 0 || Time.timeScale == 0f)
             return;
 
-        Vector2 nextPosition = GetNextPosition(transform.position);
-        transform.position = new Vector3(nextPosition.x, nextPosition.y, transform.position.z);
+        Vector2 currentPosition = transform.position;
+        Vector2 nextPosition = GetNextPosition(currentPosition);
+
+        // 現在位置と次の位置の差から実際の移動方向を取得
+        Vector2 direction = nextPosition - currentPosition;
+
+        // 移動している場合のみ回転角度を更新
+        if (direction.sqrMagnitude > 0.000001f)
+        {
+            // 移動方向から角度を計算
+            float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+
+            // Spriteが初期状態で下向きの場合、90度補正
+            transform.rotation = Quaternion.Euler(0f, 0f, angle + 90f);
+        }
+
+        // 位置を更新
+        transform.position = new Vector3(
+            nextPosition.x,
+            nextPosition.y,
+            transform.position.z
+        );
     }
 
     // 生成側から初期の移動方向を指定する。速さは各敵の設定を使う。
@@ -56,12 +76,39 @@ public abstract class Enemy : EnemyHealth
         Vector2 direction)
     {
         if (CurrentHealth <= 0 || bulletPrefab == null || appearance == null
-            || size.x <= 0f || size.y <= 0f || damage <= 0 || speed <= 0f
-            || direction.sqrMagnitude == 0f)
+            || size.x <= 0f || size.y <= 0f || damage <= 0 || speed <= 0f)
             return;
 
-        EnemyBullet bullet = Instantiate(bulletPrefab, transform.position, Quaternion.identity);
-        bullet.Launch(size, appearance, damage, speed, direction);
+        // シーン内の自機を取得
+        Player player = FindFirstObjectByType<Player>();
+
+        if (player == null)
+        {
+            Debug.LogWarning("Playerが見つからないため、敵弾を発射できません。", this);
+            return;
+        }
+
+        // 発射時点の敵と自機の位置を取得
+        Vector2 enemyPosition = transform.position;
+        Vector2 playerPosition = player.transform.position;
+
+        // 敵から自機へ向かう方向を計算
+        Vector2 shootDirection = playerPosition - enemyPosition;
+
+        if (shootDirection.sqrMagnitude < 0.000001f)
+            return;
+
+        shootDirection.Normalize();
+
+        // 敵弾を生成
+        EnemyBullet bullet = Instantiate(
+            bulletPrefab,
+            transform.position,
+            Quaternion.identity
+        );
+
+        // 発射時点で計算した方向を渡す
+        bullet.Launch(size, appearance, damage, speed, shootDirection);
     }
 
     // 移動後に画面外かを確認し、一度入場した敵が外へ出たら撃破扱いにせず消す。
@@ -92,5 +139,8 @@ public abstract class Enemy : EnemyHealth
     {
         onDefeated.Invoke();
         base.Die();
+
+        int maxHealth = GetMaxHealth();
+        ScoreUI.Instance.AddScore(maxHealth*5);
     }
 }
