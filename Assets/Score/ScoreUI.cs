@@ -34,6 +34,9 @@ public class ScoreUI : MonoBehaviour
     private TMP_Text scoreText;
 
     [SerializeField]
+    private TMP_Text resultScoreText;
+
+    [SerializeField]
     private TMP_Text addScoreText;
 
     [Header("スコアアニメーション")]
@@ -250,5 +253,23 @@ public class ScoreUI : MonoBehaviour
         {
             return;
         }
+    }
+
+    /// <summary>
+    /// 死亡時に最終スコアを表示する
+    /// </summary>
+    public void ShowResultScore()
+    {
+        if (resultScoreText == null)
+        {
+            Debug.LogWarning("resultScoreTextが設定されていません");
+            return;
+        }
+
+        // ScoreManagerから実際の最終スコアを取得
+        int finalScore = ScoreManager.Instance.GetCurrentScore();
+
+        // 最終スコアを表示
+        resultScoreText.text = finalScore.ToString("N0");
     }
 }

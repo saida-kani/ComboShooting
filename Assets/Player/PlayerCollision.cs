@@ -59,6 +59,9 @@ public class PlayerCollision : MonoBehaviour
         // タイマー停止と生存時間の表示
         gameController.GameOver();
 
+        // 死亡時の最終スコアを表示
+        ScoreUI.Instance.ShowResultScore();
+
         // スコア保存
         ScoreManager.Instance.SaveCurrentScore(player);
 

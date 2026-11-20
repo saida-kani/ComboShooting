@@ -11,7 +11,7 @@ public class HPTestCollision : MonoBehaviour
     {
         if (other.CompareTag("Enemy"))
         {
-            HPTestDamage enemyDamage = other.GetComponent<HPTestDamage>();
+            EnemyDamage enemyDamage = other.GetComponent<EnemyDamage>();
 
             if (enemyDamage != null)
             {

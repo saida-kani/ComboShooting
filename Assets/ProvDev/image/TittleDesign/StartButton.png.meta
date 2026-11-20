@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: bc18f1a7135b6a043b167d88354ca2db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2834816866031520189
+    second: StartButton_0
+  - first:
+      213: 144607954711566811
+    second: StartButton_1
+  - first:
+      213: 1409554443580534697
+    second: StartButton_2
+  - first:
+      213: 5038773851224405555
+    second: StartButton_3
+  - first:
+      213: -4836371460623874491
+    second: StartButton_4
+  - first:
+      213: -2914623409926926749
+    second: StartButton_5
+  - first:
+      213: -524130277212805063
+    second: StartButton_6
+  - first:
+      213: 2780478199939319074
+    second: StartButton_7
+  - first:
+      213: -1982321662022720007
+    second: StartButton_8
+  - first:
+      213: 2256845274123663025
+    second: StartButton_9
+  - first:
+      213: 6032073241876174549
+    second: StartButton_10
+  - first:
+      213: -4698682119532586238
+    second: StartButton_11
+  - first:
+      213: -6695456933667257942
+    second: StartButton_12
+  - first:
+      213: 950217652380661147
+    second: StartButton_13
+  - first:
+      213: -5734039561364119448
+    second: StartButton_14
+  - first:
+      213: 5959472406983657797
+    second: StartButton_15
+  - first:
+      213: -8275006549478700147
+    second: StartButton_16
+  - first:
+      213: -3804311905342689770
+    second: StartButton_17
+  - first:
+      213: 2160448840463994143
+    second: StartButton_18
+  - first:
+      213: 2277067934573075806
+    second: StartButton_19
+  - first:
+      213: 746732828506695998
+    second: StartButton_20
+  - first:
+      213: 1223892835176667474
+    second: StartButton_21
+  - first:
+      213: -424991668143951877
+    second: StartButton_22
+  - first:
+      213: 822813537426700195
+    second: StartButton_23
+  - first:
+      213: 7839194571024261147
+    second: StartButton_24
+  - first:
+      213: 8987690530712587130
+    second: StartButton_25
+  - first:
+      213: -7942845329268896576
+    second: StartButton_26
+  - first:
+      213: -4654964802989879911
+    second: StartButton_27
+  - first:
+      213: 1385314640955811322
+    second: StartButton_28
+  - first:
+      213: -3571796127847170365
+    second: StartButton_29
+  - first:
+      213: 562251185592360974
+    second: StartButton_30
+  - first:
+      213: 4427773658699248847
+    second: StartButton_31
+  - first:
+      213: 4172303094866197020
+    second: StartButton_32
+  - first:
+      213: 7564703013870538348
+    second: StartButton_33
+  - first:
+      213: 8381948346916671453
+    second: StartButton_34
+  - first:
+      213: 1902649706067009675
+    second: StartButton_35
+  - first:
+      213: -7204333950843757790
+    second: StartButton_36
+  - first:
+      213: -8056662776871893821
+    second: StartButton_37
+  - first:
+      213: 9086947767108753479
+    second: StartButton_38
+  - first:
+      213: -5085500202432887968
+    second: StartButton_39
+  - first:
+      213: 324718581323888064
+    second: StartButton_40
+  - first:
+      213: 6317740402687935934
+    second: StartButton_41
+  - first:
+      213: 3957329509574656599
+    second: StartButton_42
+  - first:
+      213: 5310255342919135114
+    second: StartButton_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StartButton_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 2125
+        height: 641
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346b7e07415b8a8d0800000000000000
+      internalID: -2834816866031520189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_1
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 660
+        width: 86
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9574c2b20c10200800000000000000
+      internalID: 144607954711566811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_2
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 658
+        width: 91
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afe03d5c4ebf8310800000000000000
+      internalID: 1409554443580534697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_3
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 626
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336f1c10f125de540800000000000000
+      internalID: 5038773851224405555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_4
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 650
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5464dafd7c1c1ecb0800000000000000
+      internalID: -4836371460623874491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_5
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 584
+        width: 63
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e8445737d2d87d0800000000000000
+      internalID: -2914623409926926749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_6
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 581
+        width: 197
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93824b23a4ae9b8f0800000000000000
+      internalID: -524130277212805063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_7
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 661
+        width: 87
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225c915f03e369620800000000000000
+      internalID: 2780478199939319074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_8
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 661
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5e29083f06d74e0800000000000000
+      internalID: -1982321662022720007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_9
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 667
+        width: 50
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6f82dc1dce15f10800000000000000
+      internalID: 2256845274123663025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_10
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 580
+        width: 98
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d61b2977aa36b350800000000000000
+      internalID: 6032073241876174549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_11
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 675
+        width: 61
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bd7c8c18deaceb0800000000000000
+      internalID: -4698682119532586238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_12
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 679
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa146d39465f413a0800000000000000
+      internalID: -6695456933667257942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_13
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 665
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95747d9be9df2d00800000000000000
+      internalID: 950217652380661147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_14
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 661
+        width: 55
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860ead036699c60b0800000000000000
+      internalID: -5734039561364119448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_15
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 661
+        width: 76
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549c00b549c44b250800000000000000
+      internalID: 5959472406983657797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_16
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 667
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b8a48d265492d80800000000000000
+      internalID: -8275006549478700147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_17
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 663
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e624b6a7e543bc0800000000000000
+      internalID: -3804311905342689770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_18
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 663
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1dc24b16c47bfd10800000000000000
+      internalID: 2160448840463994143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_19
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 659
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d19a9d835c99f10800000000000000
+      internalID: 2277067934573075806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_20
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 600
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39a3491d8dec5a00800000000000000
+      internalID: 746732828506695998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_21
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 592
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259d9d39c042cf010800000000000000
+      internalID: 1223892835176667474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_22
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 612
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff67cb54502a1af0800000000000000
+      internalID: -424991668143951877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_23
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 610
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a773b68d883b6b00800000000000000
+      internalID: 822813537426700195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_24
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 576
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b106213bde96acc60800000000000000
+      internalID: 7839194571024261147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_25
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 588
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b044a3be0babc70800000000000000
+      internalID: 8987690530712587130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_26
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 578
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc8e0b814855c190800000000000000
+      internalID: -7942845329268896576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_27
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 578
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d87dbbc2e366fb0800000000000000
+      internalID: -4654964802989879911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_28
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 580
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5a1548350a93310800000000000000
+      internalID: 1385314640955811322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_29
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 580
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cebd8d885e6e6ec0800000000000000
+      internalID: -3571796127847170365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_30
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 578
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0066cf69748dc700800000000000000
+      internalID: 562251185592360974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_31
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 580
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4b998eeac927d30800000000000000
+      internalID: 4427773658699248847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_32
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 580
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a33c81f8ff6e930800000000000000
+      internalID: 4172303094866197020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_33
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 576
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e8415cf493bf860800000000000000
+      internalID: 7564703013870538348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_34
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 132
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf04afac99a25470800000000000000
+      internalID: 8381948346916671453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_35
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 136
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b802026b3d1976a10800000000000000
+      internalID: 1902649706067009675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_36
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 128
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bdba02170150c90800000000000000
+      internalID: -7204333950843757790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_37
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 92
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c44075f3ebf03090800000000000000
+      internalID: -8056662776871893821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_38
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 71
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748db0779d25b1e70800000000000000
+      internalID: 9086947767108753479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_39
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 64
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0638fc0928cac69b0800000000000000
+      internalID: -5085500202432887968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_40
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 31
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c577cb44d1a18400800000000000000
+      internalID: 324718581323888064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_41
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb509556c6f1da750800000000000000
+      internalID: 6317740402687935934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_42
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 31
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7524e5dd8324be630800000000000000
+      internalID: 3957329509574656599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartButton_43
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 15
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fa0557911d1b940800000000000000
+      internalID: 5310255342919135114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StartButton_0: -2834816866031520189
+      StartButton_1: 144607954711566811
+      StartButton_10: 6032073241876174549
+      StartButton_11: -4698682119532586238
+      StartButton_12: -6695456933667257942
+      StartButton_13: 950217652380661147
+      StartButton_14: -5734039561364119448
+      StartButton_15: 5959472406983657797
+      StartButton_16: -8275006549478700147
+      StartButton_17: -3804311905342689770
+      StartButton_18: 2160448840463994143
+      StartButton_19: 2277067934573075806
+      StartButton_2: 1409554443580534697
+      StartButton_20: 746732828506695998
+      StartButton_21: 1223892835176667474
+      StartButton_22: -424991668143951877
+      StartButton_23: 822813537426700195
+      StartButton_24: 7839194571024261147
+      StartButton_25: 8987690530712587130
+      StartButton_26: -7942845329268896576
+      StartButton_27: -4654964802989879911
+      StartButton_28: 1385314640955811322
+      StartButton_29: -3571796127847170365
+      StartButton_3: 5038773851224405555
+      StartButton_30: 562251185592360974
+      StartButton_31: 4427773658699248847
+      StartButton_32: 4172303094866197020
+      StartButton_33: 7564703013870538348
+      StartButton_34: 8381948346916671453
+      StartButton_35: 1902649706067009675
+      StartButton_36: -7204333950843757790
+      StartButton_37: -8056662776871893821
+      StartButton_38: 9086947767108753479
+      StartButton_39: -5085500202432887968
+      StartButton_4: -4836371460623874491
+      StartButton_40: 324718581323888064
+      StartButton_41: 6317740402687935934
+      StartButton_42: 3957329509574656599
+      StartButton_43: 5310255342919135114
+      StartButton_5: -2914623409926926749
+      StartButton_6: -524130277212805063
+      StartButton_7: 2780478199939319074
+      StartButton_8: -1982321662022720007
+      StartButton_9: 2256845274123663025
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
