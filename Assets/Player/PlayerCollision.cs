@@ -35,6 +35,12 @@ public class PlayerCollision : MonoBehaviour
 
     public void TakeDamage(int attackPower)
     {
+        // HPが0以下ならダメージ処理を行わない
+        if (currentHp <= 0)
+        {
+            return;
+        }
+
         // （現在体力）ー（敵の攻撃力）
         currentHp -= attackPower;
 
