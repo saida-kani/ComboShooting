@@ -935,6 +935,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrazeDetector
   grazeText: {fileID: 33999030}
+  grazeEffectPrefab: {fileID: 7735161337977250943, guid: 9f0a6c9cc10f58b49ab093a55106e703, type: 3}
 --- !u!212 &287366432
 SpriteRenderer:
   serializedVersion: 2
