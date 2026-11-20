@@ -6,7 +6,7 @@ public class GameTitleManager : MonoBehaviour
     //バトルステージのシーンを呼び出す関数
     public void StartGame()
     {
-        SceneManager.LoadScene("BattleScene");
+        SceneManager.LoadScene("PlayGame");
     }
 
    //タイトルのシーンを呼び出す関数
